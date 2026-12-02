@@ -62,18 +62,18 @@
 
 ---
 
-### ✈️ Live Contribution Radar
+### 🐍 Contribution Snake
 
 <p align="center">
-  <em>Automated real-time flight path across GitHub contribution commits — powered by GitHub Actions.</em>
+  <em>Automated GitHub contribution snake animation — powered by GitHub Actions.</em>
 </p>
 
 <p align="center">
-  <img
-    src="https://raw.githubusercontent.com/DRafi2006/DRafi2006/main/dist/github-jet.svg"
-    alt="Autonomous Jet Contribution Radar"
-    width="100%"
-  />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DRafi2006/DRafi2006/main/dist/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DRafi2006/DRafi2006/main/dist/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/DRafi2006/DRafi2006/main/dist/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
 </p>
 
 ---
