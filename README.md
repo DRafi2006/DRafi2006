@@ -112,6 +112,24 @@
 
 <br/><br/>
 
+<p align="center">
+  <a href="https://cloud.layer5.io/user/1195d8e3-8307-4a3d-898d-cae5c1d770f6?tab=badges&badge=certified-meshery-contributor">
+    <img width="175" height="252" src="https://badges.layer5.io/assets/badges/certified-meshery-contributor/certified-meshery-contributor.png" alt="Certified Meshery Contributor" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://cloud.layer5.io/user/1195d8e3-8307-4a3d-898d-cae5c1d770f6?tab=badges&badge=first-design">
+    <img width="175" height="252" src="https://badges.layer5.io/assets/badges/first-design/first-design.png" alt="First Design" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://cloud.layer5.io/user/1195d8e3-8307-4a3d-898d-cae5c1d770f6?tab=badges&badge=first-share">
+    <img width="175" height="252" src="https://badges.layer5.io/assets/badges/first-share/first-share.png" alt="Sharing is Caring" />
+  </a>
+  <br/>
+  <sup><a href="https://badges.layer5.io">Get your own badge</a></sup>
+</p>
+
+<br/>
+
 <sub>Built with passion • Powered by open source • Dudekula Mahammad Rafi</sub>
 
 </div>
